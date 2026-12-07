@@ -8,15 +8,22 @@ body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     min-height: 100vh;
 }
-.navbar{
+
+p{
+    margin-top: 50px;
+}
+header{
     position: sticky;
-    top: 0;
+    top: 10px;
     z-index: 9999;
-    background-color:rgba(23, 19, 17, 0.85);
+}
+.navbar{
+    background-color:rgba(255, 85, 0, 0.85);
     backdrop-filter: blur(10px);
     border-bottom:rgba(245, 239, 234, 0.08);
     padding: 15px 10px;
     text-align: center;
+    border-radius: 25px;
 }
 
 .navbar ul{
