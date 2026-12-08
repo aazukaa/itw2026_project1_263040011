@@ -12,13 +12,14 @@ body {
 .retro-header{
     border-bottom:#3E2723 2px solid;
     position: sticky;
-    top: 10px;
+    top: 0;
     z-index: 9999;
 }
 .retro-navbar{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    max-width: 100%;
     padding: 1rem 5%;
     background:linear-gradient(90deg, #F5EFE6 0%, #EADBC8 50%, #F5EFE6 100%);
     font-family: Georgia, 'Times New Roman', Times, serif;
