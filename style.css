@@ -1,5 +1,15 @@
+*,*::before, *::after{
+    box-sizing: border-box;
+}
+
 html::-webkit-scrollbar{
     display: none;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 body {
@@ -35,30 +45,11 @@ body {
 }
 
 #menu, .hamburger{
+    position: sticky;
+    top: 0;
     display: none;
 }
 
-@media(max-width: 768px){
-    .hamburger{
-        display: block;
-        font-size: 28px;
-        cursor: pointer;
-        user-select:none;
-    }
-
-    .nav-links{
-        display: none;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: #333;
-        padding: 15px 25px;
-    }
-#menu:checked ~ .nav-links{
-    display: flex;}
-}
 .nav-logo{
     font-size: 1.5em;
     font-weight: bold;
@@ -81,7 +72,6 @@ body {
     padding-bottom: 4px;
 }
 
-
 .nav-links a::after{
     content:"";
     position: absolute;
@@ -95,6 +85,7 @@ body {
 .nav-links a:hover::after{
     width: 100%;
 }
+
 
 .retro-hero{
     display: flex;
@@ -125,7 +116,7 @@ body {
 }
 
 .hero-title{
-    font-size: 3.2rem;
+    font-size: clamp(3.2rem, 5vw, 3.2rem);
     line-height: 1.15;
     color: #3E2723;
     margin: 0 0 1.2rem 0;
@@ -139,10 +130,63 @@ body {
     text-underline-offset: 6px;
 }
 
-.hero-deskirpsi{
-    font-size: 1.1rem;
+.hero-deskripsi{
+    font-size: clamp(1.1rem, 2vw, 1rem);
     line-height: 1.7;
     color: #5d4037;
     margin-bottom: 2.2rem;
+}
+
+.hero-visual{
+    display: flex;
+    justify-content: center;
+}
+.retro-arch-wrapper{
+    width: 300px;
+    height: 300px;
+    border: 6px solid #3E2723;;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 6px 6px 0px #D96B27;
+}
+
+.retro-arch-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media(max-width: 768px){
+    .hamburger{
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+        user-select:none;
+    }
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #F5EFE6;
+        padding: 15px 25px;
+    }
+#menu:checked ~ .nav-links{
+    display: flex;}
+
+    .retro-hero{
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 2.5rem;
+        padding: 2rem, 5%;
+    }
+
+    .retro-arch-wrapper{
+        width: 230px;
+        height: 230px;
+    }
 }
 
