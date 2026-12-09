@@ -168,8 +168,11 @@ body {
         display: none;
         flex-direction: column;
         position: absolute;
+        align-items: flex-end;
         top: 100%;
-        left: 0;
+        right: 0;
+        left: auto;
+        gap: 1em;
         width: 100%;
         background-color: #F5EFE6;
         padding: 15px 25px;
