@@ -156,6 +156,24 @@ body {
     object-fit: cover;
 }
 
+/* css project */
+
+.img-project{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    list-style: none;
+    padding: 0 20px;
+}
+
+.img-project img{
+    width: 250px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
 @media(max-width: 768px){
     .hamburger{
         display: block;
@@ -191,5 +209,20 @@ body {
         width: 230px;
         height: 230px;
     }
-}
 
+    .img-project{
+    display: grid;
+    grid-template-rows: repeat(5, 1fr);
+    gap: 12px;
+    list-style: none;
+    padding: 0 20px;
+}  
+
+.img-project img{
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}   
+}
