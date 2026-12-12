@@ -184,7 +184,7 @@ body {
     text-align: center;
     font-size: 3rem;
     font-weight: bold;
-
+    color:#3E2723
 }
 
 .img-project{
@@ -192,30 +192,89 @@ body {
     grid-template-columns: repeat(6, 1fr);
     gap: 20px;
     max-width: 900px;
-    margin:0 auto;
+    margin:0 auto 30px auto;
     list-style: none;
     padding: 0 20px;
+    font-weight: bold;
+    font-size: 1.3rem;
 }
 
 .img-project li{
     grid-column: span 2;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
 }
 
 .img-project li:nth-child(4){
     grid-column: 2 / span 2;
 }
 
+.img-project li a{
+    display: block;
+    width: 100%;
+}
+
 .img-project img{
     width: 100%;
-    height: 220px;
+    aspect-ratio: 16 / 9;
+    height: auto;
     object-fit: cover;
+    object-position: top left;
     border-radius: 8px;
     display: block;
+    margin-bottom:10px ;
+}
+
+.img-project p{
+    margin: 6px 0 0 0;
+    color: #3E2723;
+}
+
+.img-project a img{
+    cursor: zoom-in;
+    transition: transform 0.25s ease;
+}
+
+.img-project a img:hover{
+    transform: scale(1.03);
+}
+
+.lightbox{
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background:rgba(30, 20, 15, 0.85);
+    justify-content:center;
+    align-items: center;
+    padding: 20px;
+    cursor: zoom-out;
+}
+
+.lightbox:target{
+    display: flex;
+}
+
+.lightbox img{
+    max-width: 90%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+    border: 4px solid #EADBC8;
+    box-shadow:0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: zoomMasuk 0.25s ease;
+}
+
+@keyframes zoomMasuk{
+    from {transform: scale(0.8); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
 }
 
 @media(max-width: 768px){
 
-    hero-actions a{
+    .hero-actions a{
     text-decoration: none;
     padding: 0 25px;
     background-color: #EADBC8;
@@ -253,7 +312,7 @@ body {
         flex-direction: column-reverse;
         text-align: center;
         gap: 2.5rem;
-        padding: 2rem, 5%;
+        padding: 2rem 5%;
     }
 
     .retro-arch-wrapper{
