@@ -2,6 +2,10 @@
     box-sizing: border-box;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 html::-webkit-scrollbar{
     display: none;
 }
@@ -21,6 +25,7 @@ body {
     linear-gradient(to bottom, rgba(62, 39, 35, 0.08) 1px, transparent 1px);
     background-size: 32px 32px;
     font-family: 'Georgia', serif;
+    color: #3E2723;
 }
 
 .retro-header{
@@ -34,7 +39,7 @@ body {
     justify-content: space-between;
     align-items: center;
     max-width: 100%;
-    padding: 1rem 5%;
+    padding: 1rem 6%;
     background:linear-gradient(90deg, #F5EFE6 0%, #EADBC8 50%, #F5EFE6 100%);
     font-family: Georgia, 'Times New Roman', Times, serif;
 
@@ -45,7 +50,6 @@ body {
 }
 
 #menu, .hamburger{
-    position: sticky;
     top: 0;
     display: none;
 }
@@ -91,16 +95,16 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 4rem;
-    padding: 5rem 8%;
+    gap: clamp(2rem, 5vw, 4rem);
+    padding:clamp(3rem, 6vw, 5rem) 6%;
     max-width: 1200px;
     margin: 0 auto;
-    min-height: 80vh;
+    min-height:calc(100vh - 70px);
 }
 
 .hero-actions a{
     text-decoration: none;
-    padding: 0 25px;
+    padding: 0.75rem 1.75rem;
     background-color: #EADBC8;
     color: #3E2723;
     border: 2px solid #3E2724 ;
@@ -112,12 +116,11 @@ body {
 }
 
 .hero-actions a:hover{
-    transform: scale(1.08);
+    transform: translateY(-2px);
     background-color:#D96B27;
     color:#F5EFE6;
     box-shadow: 4px 4px 0px #3E2723;
 }
-
 
 
 .hero-content{
@@ -133,15 +136,15 @@ body {
     padding: 0.4rem 1rem;
     border: 2px solid #3E2724;
     border-radius: 50px;
-    margin-bottom: 1.5rem;
+    margin: 0 0 1.25rem 0;
     box-shadow: 2px 2px 0px #3E2723;
 }
 
 .hero-title{
-    font-size: clamp(3.2rem, 5vw, 3.2rem);
+    font-size: clamp(2.1rem, 4.5vw, 3.2rem);
     line-height: 1.15;
     color: #3E2723;
-    margin: 0 0 1.2rem 0;
+    margin: 0 0 1.25rem 0;
 }
 
 .hero-title span{
@@ -153,10 +156,10 @@ body {
 }
 
 .hero-deskripsi{
-    font-size: clamp(1.1rem, 2vw, 1rem);
+    font-size: clamp(1rem, 1.5vw, 1rem);
     line-height: 1.7;
     color: #5d4037;
-    margin-bottom: 2.2rem;
+    margin: 0 0 2rem 0;
 }
 
 .hero-visual{
@@ -164,8 +167,8 @@ body {
     justify-content: center;
 }
 .retro-arch-wrapper{
-    width: 300px;
-    height: 300px;
+    width: clamp(220px, 28vw, 300px);
+    height:clamp(220px, 28vw, 300px);
     border: 6px solid #3E2723;;
     border-radius: 50%;
     overflow: hidden;
@@ -178,11 +181,19 @@ body {
     object-fit: cover;
 }
 
+.hero-actions{
+    margin-bottom: 8rem;
+}
+
 /* css project */
+
+#project{
+    padding: clamp(3rem, 6vw, 5rem) 6%;
+}
 
 #project h2{
     text-align: center;
-    font-size: 3rem;
+    font-size:clamp(2.2rem, 4vw, 3rem);
     font-weight: bold;
     color:#3E2723
 }
@@ -192,7 +203,7 @@ body {
     grid-template-columns: repeat(6, 1fr);
     gap: 20px;
     max-width: 900px;
-    margin:0 auto 30px auto;
+    margin:0 auto 40px auto;
     list-style: none;
     padding: 0 20px;
     font-weight: bold;
@@ -221,6 +232,7 @@ body {
     height: auto;
     object-fit: cover;
     object-position: top left;
+    border: 2px solid #3E2723;
     border-radius: 8px;
     display: block;
     margin-bottom:10px ;
@@ -243,7 +255,7 @@ body {
 .lightbox{
     display: none;
     position: fixed;
-    z-index: 9999;
+    z-index: 99999;
     inset: 0;
     background:rgba(30, 20, 15, 0.85);
     justify-content:center;
@@ -302,6 +314,7 @@ body {
         left: auto;
         gap: 1em;
         width: 100%;
+        border-bottom:2px solid #3E2723 ;
         background-color: #F5EFE6;
         padding: 15px 25px;
     }
@@ -312,7 +325,12 @@ body {
         flex-direction: column-reverse;
         text-align: center;
         gap: 2.5rem;
+        min-height: auto;
         padding: 2rem 5%;
+    }
+
+    .hero-actions{
+        justify-content: center;
     }
 
     .retro-arch-wrapper{
