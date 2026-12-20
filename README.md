@@ -20,7 +20,7 @@ alasan penggunaan warna warna diatas adalah konsistensi suhu warnanya yang hanga
 - Font
 1. 'Georgia', serif (pada bagian body digunakan untuk membuat tampilan menjadi tajam dan mudah dibaca di layar komputer)
 : ...
-## AI Log(lihat Bagian 5)
+## AI Log
 Tanggal: 30-november-2026
 Tool: Gemini
 Untuk: Ide konsep pembuatan portofolio
@@ -41,5 +41,4 @@ Tool: Gemini
 Untuk: Membantu membenarkan positioning yang ngacak
 Yang diambil: Cara membenarkan code untuk positioning
 
-## Bonus yang diklaim(lihat Bagian 8)
-- Dark mode: css/style.css, baris 120–160
+## Bonus yang diklaim
