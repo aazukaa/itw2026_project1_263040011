@@ -193,7 +193,7 @@ body {
     padding: clamp(3rem, 6vw, 5rem) 6%;
     max-width: 1040px;
     margin:0 auto;
-    scroll-margin-top: 80px;
+    scroll-margin-top: 50px;
 }
 
 .retro-about h2{
@@ -649,6 +649,139 @@ body {
     overflow-wrap: anywhere;
 }
 
+.contact-btn-fixed{
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background-color: #F5EFE6;
+    border: 2px solid #3E2723;
+    border-radius: 50%;
+    box-shadow: 4px 4px 0px #D96B27;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    text-decoration: none;
+    transition:box-shadow 0.2s ease,background-color 0.2s ease;
+}
+
+.contact-btn-fixed:hover{
+    background-color: #E5A93C;
+    box-shadow: 5px 5px 0px #3E2723;
+}
+
+.contact-btn-fixed:active{
+    box-shadow: 2px 2px 0px #3E2723;
+}
+
+/* css footer */
+
+.retro-footer{
+    background-color: #3E2723;
+    color: #F5EFE6;
+    border-top: 4px solid #D96B27;
+    padding: 3rem 6% 1.75rem;
+}
+
+.footer-container{
+    max-width: 1040px;
+    margin: 0 auto ;
+}
+
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding-bottom: 2rem;
+}
+
+.footer-brand h3{
+    font-size: 1.6rem;
+    color: #F5EFE6;
+    margin: 0 0 0.5rem 0;
+}
+
+.footer-brand h3 span{
+    color: #E5A93C;
+}
+
+.footer-brand p{
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #EADBC8;
+    margin: 0;
+    padding: 0;
+    max-width: 300px;
+}
+
+.footer-nav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-nav a{
+    color: #F5EFE6;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: trasnform 0.2s ease;
+}
+
+.footer-nav a:hover{
+    color: #E5A93C;
+    text-decoration: underline;
+    text-decoration-color: #D96B27;
+    text-decoration-thickness:3px;
+    text-underline-offset: 5px;
+}
+
+.footer-bottom{
+    border-top: 2px dashed rgba(245, 239, 230, 0.35);
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.9rem;
+    color: #EADBC8;
+}
+
+.footer-bottom p{
+    margin: 0;
+    padding: 0;
+}
+
+.footer-socials{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-socials a{
+    color: #EADBC8;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.footer-socials a:hover{
+    color: #E5A93C;
+}
+
 @keyframes zoomMasuk{
     from {transform: scale(0.8); opacity: 0;}
     to {transform: scale(1); opacity: 1;}
@@ -758,5 +891,19 @@ body {
     .social-item{
         padding: 0.75rem 0.9rem;
     }
+
+    .contact-btn-fixed{
+        bottom: 16px;
+        right: 16px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .footer-top, .footer-bottom{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.25rem;
+    }
+    
 }   
 }
