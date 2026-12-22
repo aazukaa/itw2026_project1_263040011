@@ -825,6 +825,7 @@ body {
         background-color: #F5EFE6;
         padding: 15px 25px;
     }
+
 #menu:checked ~ .nav-links{
     display: flex;}
 
@@ -864,6 +865,7 @@ body {
     object-fit: cover;
     border-radius: 8px;
     display: block;
+}
 
     .about-container{
         grid-template-columns: 1fr;
@@ -910,4 +912,3 @@ body {
     }
     
 }   
-}
