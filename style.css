@@ -838,7 +838,9 @@ body {
     }
 
     .hero-actions{
+        margin-top: 50px;
         justify-content: center;
+        padding: 1.5rem ;
     }
 
     .retro-arch-wrapper{
