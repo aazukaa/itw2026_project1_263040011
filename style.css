@@ -789,6 +789,10 @@ body {
 
 @media(max-width: 768px){
 
+    .retro-navbar{
+        width: 100%;
+    }
+
     .hero-actions a{
     text-decoration: none;
     padding: 0 25px;
