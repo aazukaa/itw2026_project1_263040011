@@ -108,10 +108,9 @@ body {
     padding: 0.75rem 1.75rem;
     background-color: #EADBC8;
     color: #3E2723;
-    border: 2px solid #3E2724 ;
+    border: 2px solid #3E2723 ;
     border-radius: 50px;
     box-shadow: 2px 2px 0px #3E2723;
-    margin: 0 15px;
     display: inline-block;
     transition: transform 0.25s ease, background-color 0.25s, box-shadow 0.25s ease;
 }
@@ -183,6 +182,9 @@ body {
 }
 
 .hero-actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
     margin-bottom: 8rem;
 }
 
@@ -839,9 +841,20 @@ body {
 
     .hero-actions{
         display: flex;
-        margin-top: 50px;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 2rem;
+        margin-bottom:2rem ;
         justify-content: center;
-        padding: 1.5rem ;
+        padding: 0 ;
+    }
+
+    .hero-actions a{
+        padding: 0.7rem 1.75rem;
+        margin: 0;
+        min-width: 190px;
+        text-align: center;    
     }
 
     .retro-arch-wrapper{
